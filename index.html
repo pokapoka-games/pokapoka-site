@@ -6,17 +6,17 @@
 <link rel="icon" href="assets/otter_avatar.webp" type="image/webp">
 <link rel="apple-touch-icon" href="assets/otter_avatar.webp">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ぽかぽかスタジオ">
+<meta property="og:title" content="一つゲーム">
 <meta property="og:description" content="ひとりとAIでゲームをつくる小さなスタジオ。ラッコの宝さがし、BLOOM SHOT!、三国PP。">
 <meta property="og:image" content="https://pokapoka-games.github.io/pokapoka-site/assets/ogp.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://pokapoka-games.github.io/pokapoka-site/">
-<title>ぽかぽかスタジオ</title>
+<title>一つゲーム</title>
 <meta name="description" content="ひとりとAIでゲームをつくる小さなスタジオ。ラッコの宝さがし、BLOOM SHOT!、三国PP。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
-/* ぽかぽかスタジオ 公式サイト（B 展柜） */
+/* 一つゲーム 公式サイト（B 展柜） */
 :root{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
@@ -74,6 +74,7 @@ a{color:inherit}
 .B .sg .btn{background:#ffd25a;color:#5a1210}
 .B .sg .wide{width:100%;border-radius:14px;border:4px solid #ffd25a;aspect-ratio:16/10;object-fit:cover}
 .B .sg .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}
+.B .genre{display:inline-block;border:2px solid currentColor;font-size:14px;font-weight:800;padding:2px 10px;border-radius:99px;margin:0 6px 10px 0;vertical-align:top}
 .B .pill{display:inline-block;background:#161218;color:#fff;font-size:13px;font-weight:800;padding:3px 10px;border-radius:6px;margin-bottom:10px}
 .B footer{background:#161218;color:#fff;padding-block:40px calc(40px + env(safe-area-inset-bottom,0px))}
 .B footer .wrap{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
@@ -106,7 +107,7 @@ a{color:inherit}
 </head>
 <body>
 <div class="site B on" id="top">
-  <header class="top g"><a class="brand" href="#top"><img src="assets/otter_avatar.webp" alt=""><span>ぽかぽかスタジオ</span></a><nav><a href="#rk-b">ラッコ</a><a href="#bs-b">BLOOM SHOT!</a><a href="#sg-b">三国PP</a></nav></header>
+  <header class="top g"><a class="brand" href="#top"><img src="assets/otter_avatar.webp" alt=""><span>一つゲーム</span></a><nav><a href="#rk-b">ラッコ</a><a href="#bs-b">BLOOM SHOT!</a><a href="#sg-b">三国PP</a></nav></header>
   <div class="shelf">
     <a href="#rk-b"><img src="assets/hero_otter.webp" alt="" style="object-position:70% 60%"><b>ラッコの宝さがし</b></a>
     <a href="#bs-b"><img src="assets/bs_kv_punch.webp" alt=""><b>BLOOM SHOT!</b></a>
@@ -115,12 +116,12 @@ a{color:inherit}
   <section class="lead g">
     <div class="wrap">
       <h1>ひとりとAIで、<br>ゲームつくってます。</h1>
-      <p>ぽかぽかスタジオは、ひとりの開発者がAIといっしょに動かしている小さなスタジオ。つくりかけの様子も、X・Instagram・TikTokで毎日お見せしています。</p>
+      <p>一つゲームは、ひとりの開発者がAIといっしょに動かしている小さなスタジオ。つくりかけの様子も、X・Instagram・TikTokで毎日お見せしています。</p>
     </div>
   </section>
   <section class="band rk g" id="rk-b">
     <div class="wrap">
-      <div><span class="pill">テスト版 公開中</span><h3>ラッコの宝さがし</h3><div class="meta">放置RPG ／ LINEで遊べる</div><p>ラッコが石で貝をわって、装備をあつめる放置RPG。たたかって、貝をわって、おうちでひとやすみ。</p>
+      <div><span class="genre">放置RPG</span><span class="pill">テスト版 公開中</span><h3>ラッコの宝さがし</h3><div class="meta">LINEで遊べる</div><p>ラッコが石で貝をわって、装備をあつめる放置RPG。たたかって、貝をわって、おうちでひとやすみ。</p>
         <div class="acts"><a class="btn" href="https://miniapp.line.me/2012875770-WTmcsG3D?src=site&amp;utm_campaign=site_top">LINEで遊ぶ（無料）</a></div></div>
       <div class="phone"><video src="assets/rk_play.mp4" poster="assets/rk_play_poster.webp" autoplay muted loop playsinline></video></div>
       <img class="kv" src="assets/rk_cheer.webp" alt="" style="object-fit:contain">
@@ -128,22 +129,22 @@ a{color:inherit}
   </section>
   <section class="band bs g" id="bs-b">
     <div class="wrap">
-      <div><img class="logo" src="assets/bs_logo_sticker.webp" alt="BLOOM SHOT!"><div class="meta" style="margin-top:18px">パズル×ペイントRPG ／ 12.19（土）クローズドテスト</div><p>玉をはじいて、そろえて、合体。ペイントで街ごと塗りつぶす、スプレーバトル。</p>
+      <div><span class="genre">パズル×ひっぱり</span><br><img class="logo" src="assets/bs_logo_sticker.webp" alt="BLOOM SHOT!"><div class="meta" style="margin-top:18px">12.19（土）クローズドテスト</div><p>玉をはじいて、そろえて、合体。ペイントで街ごと塗りつぶす、スプレーバトル。</p>
         <div class="acts"><a class="btn" href="https://x.com/pokapoka_game">Xでお知らせを受け取る</a></div></div>
       <div class="phone"><video src="assets/bs_play.mp4" poster="assets/bs_play_poster.webp" autoplay muted loop playsinline></video></div>
-      <img class="kv" src="assets/bs_kv_ace.webp" alt="">
+      <img class="kv" src="assets/bs_kv_guren.webp" alt="紅蓮" style="object-fit:contain;border-radius:0;filter:drop-shadow(0 10px 18px #0006)">
     </div>
   </section>
   <section class="band sg g" id="sg-b">
     <div class="wrap">
-      <div><img class="logo" src="assets/sg_logo.webp" alt="三国PP" style="width:min(100%,300px)"><div class="meta" style="margin-top:14px">陣取りストラテジー ／ 開発中</div><p>指でなぞって大軍を送りこむ。三国志の武将たちと城を取りあう、ちびキャラ陣取りゲーム。</p>
+      <div><span class="genre">戦略シミュレーション</span><br><img class="logo" src="assets/sg_logo.webp" alt="三国PP" style="width:min(100%,300px)"><div class="meta" style="margin-top:14px">開発中</div><p>指でなぞって大軍を送りこむ。三国志の武将たちと城を取りあう、ちびキャラ陣取りゲーム。</p>
         <div class="acts"><a class="btn off" aria-disabled="true">ただいま開発中</a></div></div>
-      <img class="wide" src="assets/sg_play.webp" alt="三国PPのプレイ画面">
+      <video class="wide" src="assets/sg_play.mp4" poster="assets/sg_play_poster.webp" autoplay muted loop playsinline aria-label="三国PPのプレイ画面"></video>
     </div>
   </section>
   <footer class="g">
     <div class="wrap">
-      <div><div class="ttl" style="font-size:22px">ぽかぽかスタジオ</div><small>お問い合わせは X のDMへどうぞ。当スタジオの作品・映像には、生成AIでつくったコンテンツが含まれます。<br>© 2026 ぽかぽかスタジオ</small></div>
+      <div><div class="ttl" style="font-size:22px">一つゲーム</div><small>お問い合わせは X のDMへどうぞ。当スタジオの作品・映像には、生成AIでつくったコンテンツが含まれます。<br>© 2026 一つゲーム</small></div>
       <div class="sns" data-sns></div>
     </div>
   </footer>
